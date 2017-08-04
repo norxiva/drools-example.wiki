@@ -38,6 +38,8 @@ open your browser using url: http://ip_address:8080(wildfly welcome page).
 
 vi ~/.profile to add WILDFLY_HOME/bin to PATH and source .profile
 
+## add management user
+
 	norxiva@debian210:/usr/local/wildfly/wildfly-10.1.0.Final/bin$ sudo ./add-user.sh
 
 	What type of user do you wish to add? 
@@ -67,5 +69,15 @@ vi ~/.profile to add WILDFLY_HOME/bin to PATH and source .profile
 	e.g. for a slave host controller connecting to the master or for a Remoting connection for server to server EJB calls.
 	yes/no? yes
 	To represent the user add the following to the server-identities definition <secret value="d2lsZGFkbWlu" />
+
+## deploy war
+
+	norxiva@debian210:/usr/local/wildfly/wildfly-10.1.0.Final/bin$ jboss-cli.sh 
+	You are disconnected at the moment. Type 'connect' to connect to the server or 'help' for the list of supported commands.
+	[disconnected /] connect
+	Authenticating against security realm: ManagementRealm
+	Username: wildadmin
+	Password: 
+	[standalone@localhost:9990 /] deploy /home/norxiva/kie-drools-wb-7.1.0.Final-wildfly10.war
 
 
