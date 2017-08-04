@@ -16,3 +16,5 @@ sudo useradd -g wildfly wildfly
 sudo chown wildfly:wildfly -R /opt/wildfly
 sudo chown wildfly:wildfly -R /usr/local/wildfly/wildfly-10.1.0.Final
 
+
+
