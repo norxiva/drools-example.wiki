@@ -34,6 +34,6 @@
 
     sudo service wildfly start
 
-open your browser using url: http://<ip>:8080(wildfly welcome page).
+open your browser using url: http://ip_address:8080(wildfly welcome page).
 
 
