@@ -11,7 +11,7 @@
     sudo ln -s /usr/local/wildfly/wildfly-10.1.0.Final /opt/wildfly
 
     sudo addgroup wildfly
-    sudo useradd -g wildfly wildfly
+    sudo useradd -g wildfly -d /home/wildfly -m wildfly
     sudo chown wildfly:wildfly -R /opt/wildfly
     sudo chown wildfly:wildfly -R /usr/local/wildfly/wildfly-10.1.0.Final
 
